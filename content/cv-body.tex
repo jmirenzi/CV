@@ -1,0 +1,129 @@
+% !TEX root = ../cv.tex
+% CV body — template-agnostic. Every template class implements:
+%   \cvsection  \cventry  \cvsub  \cvlabel  cvitems  \cvpub  \cvaward
+%   cvskills/\cvskill  \kw
+
+\cvsection{Education}
+
+\cventry{M.S. Robotics}{Carnegie Mellon University}{Pittsburgh, PA}{Expected May 2027}
+\cvsub{\cvlabel{Advisor:} Henny Admoni}
+\cvsub{\cvlabel{Focus:} Human-Robot Collaborative Learning, Belief Modeling}
+
+\cventry{B.S. Mechanical Engineering}{University of Maryland}{College Park, MD}{May 2023}
+\cvsub{\cvlabel{Minors:} Robotics, Computer Engineering, Mathematics}
+\cvsub{\cvlabel{GPA:} 3.75 \quad \cvlabel{Honors:} Gemstone Program, Clark Legacy Scholar (merit-based scholarship, 2018)}
+
+\cvsection{Research \& Engineering Experience}
+
+\cventry{Graduate Researcher}{HARP Lab, Carnegie Mellon University}{}{Oct 2025 -- Present}
+\cvsub{Human-Robot Interaction (\kw{HRI}) Research}
+\begin{cvitems}
+  \item Researching \kw{Human-Autonomy Teams} for informed human teaching
+  \item Developing a meta-learning algorithm using ToM-2 for \kw{household robotics}
+  \item In collaboration with Toyota Research Institute, designing \kw{personalized breakdown detection}
+        for users with MCI in a cooking environment
+\end{cvitems}
+
+\cventry{Robotics Specialist}{CATT Lab, University of Maryland}{}{Oct 2023 -- Aug 2025}
+\begin{cvitems}
+  \item Robotics technical expert for a team building a Robotic Technical Dashboard
+  \item Developed a real-time \kw{self-supervised multi-modal anomaly detection model}
+  \item Worked with the ROS-integrated Phoenix Autonomy Stack from ARL
+  \item Performed hardware repair and maintenance on the ClearPath Husky robot
+  \item Created ROS-based \kw{MITM attacks} to alter the perceived point cloud
+\end{cvitems}
+
+\cventry{Independent Researcher}{PRG Lab, University of Maryland}{}{Sept 2023 -- Dec 2024}
+\cvsub{Part-time, with Dr.\ Yiannis Aloimonos}
+\begin{cvitems}
+  \item Added wing proprioception to the hummingbird-inspired Nimble+ Flapper Drone
+  \item Created a test deck to incorporate the wing sensors into the CrazyFlie firmware
+  \item Used wing position to model high-frequency movement and stabilize the camera frame for visual odometry
+  \item Developed a MuJoCo implementation of the Nimble+ Flapper Drone
+\end{cvitems}
+
+\cventry{Design Engineer}{Airgility}{}{Sept 2020 -- Sept 2023}
+\cvsub{Aerial robotics startup}
+\begin{cvitems}
+  \item Designed, tested, and assembled the Minotaur drone, using \kw{PX4} firmware to create a new type of \kw{tilt-rotor drone}
+  \item Updated the controller-to-drone pipeline to incorporate ROS2
+  \item \kw{Designed a PCB} for power distribution and sensor integration
+  \item Developed a battery system implemented across the company's product suite
+  \item Led a team from ideation to working prototype of a taggant security system
+  \item Wrote manufacturing SOPs and assembly documentation; formalized the 3D printing operation
+  \item Supported product demos to customers and investors
+\end{cvitems}
+
+\cventry{Independent Researcher}{MoT Lab, University of Maryland}{}{Jan 2023 -- May 2023}
+\cvsub{With Dr.\ Michael Otte}
+\begin{cvitems}
+  \item Designed and tested algorithms to arrange a \kw{robotic swarm} of Kilobots in concentric circles
+  \item Designed connectors and tested the validity of Duo pairs
+  \item Presented work at the UMD Robotics Research Symposium
+\end{cvitems}
+
+\cventry{Robotics Intern}{ArtIAMAS \& Army Research Laboratory}{}{June 2022 -- Aug 2022}
+\begin{cvitems}
+  \item Designed a robotic system to survive a 30\,ft drop and survey the ground for ArUco markers
+  \item Designed a mechanical shell to protect and support a robotic dog on landing
+  \item Integrated ROS between the robotic dog and a Raspberry Pi 4
+  \item Presented work at the ARL facility at Graces Quarters
+\end{cvitems}
+
+\cventry{Team AutoCycle}{Gemstone Honors Program, UMD}{}{Apr 2019 -- May 2022}
+\cvsub{Four-year undergraduate team research project}
+\begin{cvitems}
+  \item Designed and built an \kw{autonomous bicycle} that drives itself to a rider, is ridden, then drives itself away
+  \item Worked on preliminary control system design
+  \item Developed and manufactured the power distribution board for the bicycle
+  \item Defended thesis in front of a panel of experts
+\end{cvitems}
+
+\cvsection{Conference Publications}
+
+\cvpub{ToM-2 Understanding Statements for Teacher-Guided Preference Learning}
+  {\textbf{Mirenzi, J.}, Admoni, H.}
+  {International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027) \textbar\ \href{https://arxiv.org/abs/2608.11229}{arXiv:2608.11229}}
+  {Under review}
+
+\cvpub{Self-Supervised Time-Series Anomaly Detection with Temporal Logic Explanations}
+  {Noorani, M., Puranic, A., \textbf{Mirenzi, J.}, Baras, J.S.}
+  {Game Theory and AI for Security (GameSec 2025)}
+  {Oct 2025}
+
+\cvpub{Multimodal Anomaly Detection for Autonomous Cyber-Physical Systems Empowering Real-World Evaluation}
+  {Noorani, M., Puthanveettil, T.V., Zoulkarni, A., \textbf{Mirenzi, J.}, Grody, C.D., Baras, J.S.}
+  {Decision and Game Theory for Security (GameSec 2024), LNCS vol.\ 14908, Springer}
+  {Oct 2024}
+
+\cvsection{Workshop Papers}
+
+\cvpub{Synchronizing Beliefs with Second-Order Theory-of-Mind in Human-Autonomy Teams}
+  {\textbf{Mirenzi, J.}, Admoni, H.}
+  {IROS 2026 Workshop on Leveraging Behavioral Models in Human-Autonomy Teams (BEMHAT) \textbar\ \href{https://arxiv.org/abs/2608.11229v1}{arXiv:2608.11229v1}}
+  {Oct 2026}
+
+\cvsection{Teaching Experience}
+
+\cventry{Teaching Assistant}{University of Maryland}{}{Jan 2020 -- May 2020}
+\begin{cvitems}
+  \item \cvlabel{ENME382: Introduction to Materials Science} --- crystal structures, polymers, phases of iron, and material selection
+  \item \cvlabel{ENME202: Computing Fundamentals for Engineers} --- MATLAB and C++
+  \item \cvlabel{GEMS102 \& GEMS104} --- mentored first-year Gemstone students in research literacy, ideation, and team formation
+\end{cvitems}
+
+\cvsection{Skills}
+
+\begin{cvskills}
+  \cvskill{Languages}{Python, C/C++, Julia, MATLAB, Verilog, STM32Cube}
+  \cvskill{Robotics \& ML}{ROS1/2, PX4, MuJoCo, PyTorch, TensorFlow, OpenCV}
+  \cvskill{Hardware \& CAD}{PCB Design, Eagle, Fusion 360, SolidWorks, Autodesk Inventor, PlatformIO, FluidCNC}
+\end{cvskills}
+
+\cvsection{Leadership \& Service}
+
+\cventry{Web Chair}{IEEE/ACM International Conference on Human-Robot Interaction (HRI '27)}{}{2027}
+
+\cventry{Program Advisor}{Capitol City Robotics}{}{Nov 2023 -- Apr 2025}
+
+\cventry{President}{Pi Tau Sigma (ME Honor Society), UMD}{}{May 2022 -- May 2023}
