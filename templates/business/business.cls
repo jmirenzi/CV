@@ -85,29 +85,29 @@
   \g@addto@macro\cv@contacts{\cv@contactrow{#1}{#2}{#3}}}
 \newcommand{\cv@icon}[1]{%
   \tikz[baseline=(i.base)]\node[circle,draw=accent,line width=0.85pt,
-    inner sep=0pt,minimum size=1.45em,text=accent,font=\scriptsize](i){#1};}
+    inner sep=0pt,minimum size=1.35em,text=accent,font=\scriptsize](i){#1};}
 \newcommand{\cv@contactrow}[3]{%
   \ifcv@firstcontact\global\cv@firstcontactfalse
-  \else{\color{rule}\rule[0.15em]{\linewidth}{0.6pt}}\par\fi
+  \else\par\vspace{0.3em}{\color{rule}\hrule height 0.6pt}\vspace{0.3em}\fi
   \hfill{\fontsize{9.5}{12}\selectfont\color{contact}%
     \if\relax\detokenize{#3}\relax #2\else\href{#3}{#2}\fi}%
-  \hspace{0.45em}\cv@icon{#1}\par\vspace{0.3em}}
+  \hspace{0.45em}\cv@icon{#1}\par}
 
 \newcommand{\makeheader}{%
   \begin{minipage}[c]{0.6\textwidth}
-    {\fontsize{32}{36}\selectfont\color{accent}%
+    {\fontsize{28}{30}\selectfont\color{accent}%
       {\namebold\MakeUppercase{\cv@first}}\hspace{0.25em}{\namelight\MakeUppercase{\cv@last}}}\par
-    \vspace{0.35em}
-    {\mediumfont\fontsize{13}{16}\selectfont\color{ink}\cv@tagline}
+    \vspace{0.2em}
+    {\mediumfont\fontsize{12}{14}\selectfont\color{ink}\cv@tagline}
   \end{minipage}\hfill
   \begin{minipage}[c]{0.36\textwidth}
     \cv@contacts
   \end{minipage}\par
-  \vspace{0.6em}}
+  \vspace{0.1em}}
 
 % ---------- sections ----------
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{0.85em}\Needspace{6\baselineskip}%
+  \par\addvspace{0.85em}\Needspace{4.5\baselineskip}%
   {\headingfont\fontsize{12}{14}\selectfont\color{muted}\MakeUppercase{#1}}\par
   \vspace{0.1em}%
   \makebox[0pt][l]{\color{accent}\rule[1.4pt]{0.55in}{2.6pt}}%
