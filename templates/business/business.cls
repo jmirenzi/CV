@@ -106,17 +106,22 @@
   \vspace{0.1em}}
 
 % ---------- sections ----------
+% A heading reserves room for itself plus the first entry line, so the first
+% entry after a heading skips its own Needspace (which would allow a break).
+\newif\ifcv@afterhead
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{0.85em}\Needspace{4.5\baselineskip}%
+  \par\addvspace{0.75em}\Needspace{3.5\baselineskip}%
   {\headingfont\fontsize{12}{14}\selectfont\color{muted}\MakeUppercase{#1}}\par
-  \vspace{0.1em}%
+  \nopagebreak\vspace{0.1em}%
   \makebox[0pt][l]{\color{accent}\rule[1.4pt]{0.55in}{2.6pt}}%
   {\color{rule}\rule{\linewidth}{0.6pt}}\par\nopagebreak
-  \vspace{0.2em}}
+  \vspace{0.2em}\global\cv@afterheadtrue}
 
 % \cventry{role}{organisation}{location}{dates}
 \newcommand{\cventry}[4]{%
-  \par\addvspace{0.6em}\Needspace{2.2\baselineskip}%
+  \par\addvspace{0.5em}%
+  \ifcv@afterhead\nopagebreak\global\cv@afterheadfalse
+  \else\Needspace{2.2\baselineskip}\fi
   {\mediumfont\fontsize{11}{14}\selectfont\color{ink}#1}\hfill
   {\fontsize{9.5}{12}\selectfont
     {\color{accentlight}#2}{\color{muted}\if\relax\detokenize{#3}\relax\else, #3\fi
@@ -135,12 +140,12 @@
 
 % \cvpub{title}{authors}{venue}{date}
 \newcommand{\cvpub}[4]{%
-  \par\addvspace{0.55em}%
+  \par\addvspace{0.45em}%
   \begin{tabular*}{\linewidth}{@{}p{0.84\linewidth}@{\extracolsep{\fill}}r@{}}
     \leavevmode\raggedright\mediumfont\fontsize{10.5}{13.5}\selectfont\color{ink}#1 &
     \leavevmode\fontsize{9.5}{12}\selectfont\color{muted}#4
   \end{tabular*}\par
-  \vspace{0.15em}%
+  \vspace{0.05em}%
   {\fontsize{9.5}{13}\selectfont #2}\par
   {\fontsize{9.5}{13}\selectfont\color{accentlight}#3}\par}
 
