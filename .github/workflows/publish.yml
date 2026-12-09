@@ -1,0 +1,58 @@
+# Builds cv.tex with LuaLaTeX and publishes the PDF to GitHub Pages at
+#   https://jmirenzi.github.io/CV/cv.pdf
+# One-time setup: Settings -> Pages -> Source: "GitHub Actions".
+name: Publish CV
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # Runs latexmk in the repo root, so latexmkrc (out_dir, TEXINPUTS) applies.
+      - name: Compile CV
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: cv.tex
+          latexmk_use_lualatex: true
+
+      - name: Stage site
+        run: |
+          mkdir -p _site
+          cp build/cv.pdf _site/cv.pdf
+          # /CV/ redirects to the PDF
+          cat > _site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <meta charset="utf-8">
+          <title>CV</title>
+          <meta http-equiv="refresh" content="0; url=cv.pdf">
+          <a href="cv.pdf">CV (PDF)</a>
+          EOF
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}cv.pdf
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

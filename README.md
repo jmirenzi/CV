@@ -20,6 +20,14 @@ latexmk cv.tex
 
 The PDF is written to `build/cv.pdf`.
 
+## Publishing
+
+Every push to `main` builds the CV with GitHub Actions ([.github/workflows/publish.yml](.github/workflows/publish.yml)) and deploys it to GitHub Pages:
+
+- https://jmirenzi.github.io/CV/cv.pdf
+
+One-time setup: Settings → Pages → Source: "GitHub Actions".
+
 ## Colours
 
 `\documentclass[navy]{business}`. The options are `navy`, `blue`, `black`, `burgundy`, `green` and `orange`, matching the six Word versions.
