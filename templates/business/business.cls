@@ -110,7 +110,7 @@
 % entry after a heading skips its own Needspace (which would allow a break).
 \newif\ifcv@afterhead
 \newcommand{\cvsection}[1]{%
-  \par\addvspace{0.75em}\Needspace{3.5\baselineskip}%
+  \par\addvspace{0.5em}\Needspace{3.5\baselineskip}%
   {\headingfont\fontsize{12}{14}\selectfont\color{muted}\MakeUppercase{#1}}\par
   \nopagebreak\vspace{0.1em}%
   \makebox[0pt][l]{\color{accent}\rule[1.4pt]{0.55in}{2.6pt}}%
@@ -119,7 +119,7 @@
 
 % \cventry{role}{organisation}{location}{dates}
 \newcommand{\cventry}[4]{%
-  \par\addvspace{0.5em}%
+  \par\addvspace{0.4em}%
   \ifcv@afterhead\nopagebreak\global\cv@afterheadfalse
   \else\Needspace{2.2\baselineskip}\fi
   {\mediumfont\fontsize{11}{14}\selectfont\color{ink}#1}\hfill
